@@ -1,0 +1,27 @@
+{
+ "name": "Share Triggers",
+ "prompt": "Is it possible to create a dashboard? like a widget, our live widget.",
+ "look": {
+  "level": 2,
+  "style": "Nearest first",
+  "move": "digits",
+  "idea": "Which share is closest to its buy level",
+  "hero": "gap to the nearest trigger",
+  "archetype": "tiles",
+  "palette": "light pink",
+  "type": "default"
+ },
+ "hosts": [
+  "query1.finance.yahoo.com"
+ ],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 15
+  }
+ ],
+ "platform": "android",
+ "harness": "2.0"
+}
